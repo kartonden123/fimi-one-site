@@ -10,11 +10,11 @@
 
 ## GitHub Pages
 
-Репозиторий: `fimi-one-site` (ветка `main`, папка `/`).
+Репозиторий: [kartonden123/fimi-one-site](https://github.com/kartonden123/fimi-one-site) (ветка `main`, папка `/`).
 
-После включения Pages сайт будет доступен по адресу:
+Сайт опубликован через GitHub Pages:
 
-`https://<github-username>.github.io/fimi-one-site/`
+**https://kartonden123.github.io/fimi-one-site/**
 
 ## Локальный просмотр
 
